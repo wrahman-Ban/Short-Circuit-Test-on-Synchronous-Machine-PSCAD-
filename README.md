@@ -1,0 +1,2 @@
+# Short-Circuit-Test-on-Synchronous-Machine-PSCAD-
+ Simulated a three-phase short circuit on a synchronous generator using PSCAD. Analyzed transient and subtransient current decay, verified theoretical time constants, and observed field current behavior. A hands-on dive into power system fault analysis—bridging my background in cybersecurity and networking with electrical infrastructure reliability
